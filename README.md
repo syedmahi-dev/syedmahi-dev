@@ -39,7 +39,7 @@ My work sits at the boundary between **systems correctness and practical product
 | **[`Classroom-Management-System`](https://github.com/syedmahi-dev/Classroom-Management-System)** | Next.js 14 · Prisma · PWA | Self-hostable **GPL-3.0** university cohort portal with alternating Type A/B odd-even lab routines, holiday week shifting, direct-to-Google-Drive resumable uploads, TOTP 2FA, SSE live updates, and FCM push alerts. | [Repo](https://github.com/syedmahi-dev/Classroom-Management-System) · [Case Study](https://syedmahi.me/projects/ipe24-classroom) |
 | **[`answer-discovery-geo`](https://github.com/syedmahi-dev/answer-discovery-geo)** | Python · Agent Skills | Open-format Agent Skill implementing an **8-phase evidence-gated GEO/AEO workflow** — unbranded question discovery, honest fit scoring (`3F+2I+2E+2G-R`), `OAI-SearchBot` readiness audits, and ChatGPT Search baselines. | [Repo](https://github.com/syedmahi-dev/answer-discovery-geo) |
 
-> **Indie Product in Production:** **[Vendryx](https://getvendryx.com)** — an online store builder with a free plan built for independent sellers transitioning off WhatsApp & Facebook commerce.
+> **Indie Product in Development:** **[Vendryx](https://getvendryx.com)** — a unified commerce platform for physical shops, F-commerce, and web storefronts with built-in AI customer support and automated COD order confirmation calling.
 
 ---
 
