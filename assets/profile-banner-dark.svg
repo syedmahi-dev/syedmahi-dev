@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg-dark)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid-dark)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Left Accent Bar -->
+  <rect x="52" y="48" width="4" height="164" rx="2" fill="url(#accent-dark)"/>
+
+  <!-- Eyebrow -->
+  <text x="80" y="72" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2.4">
+    INDEPENDENT SYSTEMS ENGINEER &amp; INDIE DEVELOPER
+  </text>
+
+  <!-- Main Name -->
+  <text x="80" y="132" fill="#F8FAFC" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">
+    Syed Mahi
+  </text>
+
+  <!-- Subtitle -->
+  <text x="80" y="170" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    Bare-metal Rust engines · Multi-tenant Go &amp; PostgreSQL systems · Privacy-first tools &amp; verifiable AI
+  </text>
+
+  <!-- Bottom Meta Line -->
+  <text x="80" y="206" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500">
+    Dhaka, Bangladesh  ·  syedmahi.me  ·  github.com/syedmahi-dev
+  </text>
+
+  <!-- Right Spec Card -->
+  <rect x="860" y="54" width="286" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="884" cy="78" r="4.5" fill="#38BDF8"/>
+  <text x="898" y="83" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">systems.profile</text>
+  <line x1="876" y1="96" x2="1130" y2="96" stroke="#1E293B" stroke-width="1"/>
+  <text x="880" y="122" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">core    </text>
+  <text x="946" y="122" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Rust · Go · TypeScript</text>
+  <text x="880" y="147" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">data    </text>
+  <text x="946" y="147" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">PostgreSQL · RLS · Redis</text>
+  <text x="880" y="172" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">focus   </text>
+  <text x="946" y="172" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Throughput &amp; Isolation</text>
+  <text x="880" y="194" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">status  </text>
+  <text x="946" y="194" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">● Shipping open-source</text>
+</svg>
